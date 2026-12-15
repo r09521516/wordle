@@ -37,7 +37,11 @@ const WORDSLIST = [
   "MANGO", "CLOWN", "GRAPE", "JUICE", "STORY", "VALUE",
   "NOVEL", "SUSHI", "BAGEL", "CREAM", "SUGAR", "SNACK",
   "HUMAN", "OFTEN", "READY", "ROBOT", "ERROR", "ELITE",
-  "WATCH", "GUILT",
+  "WATCH", "GUILT", "PAPER", "PHONE", "DIARY", "STAIN",
+  "SAINT", "CRAVE", "COMET", "STARE", "STONE", "GRONE",
+  "GOOSE", "MAKER", "EJECT", "MOUNT", "DRIVE", "PEDAL",
+  "SCENT", "TIGER", "LEMON", "DAISY", "WHALE", "STEAK",
+  "AMBER", "OLIVE", "BROWN", "CORAL", "FRONT", "THROW",
 ];
 
 const generateDefaultWords = () => {
