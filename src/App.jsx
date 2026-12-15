@@ -11,7 +11,7 @@ documentHeight();
 const WORDSLIST = [
   "APPLE", "PEARL", "CANDY", "DIRTY", "HELLO", "BREAD", 
   "PEACH", "TOAST", "SHORT", "GHOST", "GUESS", "WEIRD", 
-  "LEAVE", "QUERY", "EXIST", "UNITY", "WORTH", "PIGGY", 
+  "LEAVE", "QUERY", "EXIST", "UNITY", "WORTH", "FINAL", 
   "BRAWL", "COUCH", "YUMMY", "SMILE", "QUITE", "MAYBE", 
   "PAUSE", "STAND", "DRINK", "CAUSE", "SLEEP", "JELLY",
   "OCEAN", "SPEED", "FRESH", "COVER", "NORTH", "VOICE",
@@ -42,6 +42,7 @@ const WORDSLIST = [
   "GOOSE", "MAKER", "EJECT", "MOUNT", "DRIVE", "PEDAL",
   "SCENT", "TIGER", "LEMON", "DAISY", "WHALE", "STEAK",
   "AMBER", "OLIVE", "BROWN", "CORAL", "FRONT", "THROW",
+  "EIGHT", "THREE", "SEVEN", "SCONE", "JUDGE", "NURSE"
 ];
 
 const generateDefaultWords = () => {
